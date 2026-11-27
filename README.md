@@ -3,19 +3,25 @@
 To write a python program for simulating ARP protocols using TCP.
 ## ALGORITHM:
 ## Client:
-1. Start the program
-2. Using socket connection is established between client and server.
-3. Get the IP address to be converted into MAC address.
-4. Send this IP address to server.
-5. Server returns the MAC address to client.
+
+1. Start the program.
+2. Create a socket and establish a connection with the server.
+3. Get the IP address for ARP or MAC address for RARP.
+4. Send the address to the server.
+5. Receive the corresponding MAC address for ARP or IP address for RARP.
+6. Display the received result.
+7. Close the socket connection.
+
 ## Server:
-1. Start the program
-2. Accept the socket which is created by the client.
-3. Server maintains the table in which IP and corresponding MAC addresses are
-stored.
-4. Read the IP address which is send by the client.
-5. Map the IP address with its MAC address and return the MAC address to client.
-P
+
+1. Start the program.
+2. Create a socket and bind it to the required port.
+3. Listen and accept the client connection.
+4. Maintain a table containing corresponding IP and MAC addresses.
+5. Receive the IP address or MAC address from the client.
+6. Search the table for the corresponding address.
+7. Send the mapped MAC address for ARP or IP address for RARP to the client.
+8. Close the socket connection.
 ## PROGRAM - ARP
 server:
 ```
